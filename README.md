@@ -67,4 +67,4 @@ Acest proiect îmbină cunoștințele de programare cu interesul meu pentru psih
 ---
 
 ⭐ Acest portofoliu reflectă dezvoltarea competențelor mele tehnice și va fi actualizat pe măsură ce finalizez noi proiecte.
-lizat periodic cu noi proiecte și competențe dobândite.
+
