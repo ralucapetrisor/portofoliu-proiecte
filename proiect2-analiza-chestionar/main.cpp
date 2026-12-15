@@ -60,8 +60,11 @@ void afiseazaStatistici(const vector<int>& raspunsuri) {
     cout << "\nDistributia raspunsurilor:\n";
 
     for (int i = 1; i <= 5; i++) {
-        cout << "Scor " << i << ": "
-             << frecventa[i] << " participanti\n";
+        
+cout << "Scor " << i << ": "
+     << frecventa[i]
+     << (frecventa[i] == 1 ? " participant\n" : " participanti\n");
+
     }
 }
 
