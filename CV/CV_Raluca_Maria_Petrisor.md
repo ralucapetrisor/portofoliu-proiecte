@@ -28,8 +28,7 @@ Sunt interesată de tehnologie, programare și înțelegerea comportamentului um
 - **Baze de date:** SQL
 - **Sisteme de operare:** Linux
 - **Instrumente și medii de dezvoltare:** WampServer
-- **Controlul versiunilor:** Git și GitHub (în curs de învățare)
-
+- **Controlul versiunilor:** Version Control cu Git & GitHub (în curs de învățare)
 ## Proiecte academice
 
 În cadrul studiilor universitare îmi dezvolt competențele de programare prin realizarea unor proiecte practice.
