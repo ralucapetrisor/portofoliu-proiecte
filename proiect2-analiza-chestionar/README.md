@@ -98,9 +98,9 @@ Scor maxim: 5
 Distributia raspunsurilor:
 Scor 1: 0 participanti
 Scor 2: 0 participanti
-Scor 3: 1 participanti
-Scor 4: 1 participanti
-Scor 5: 1 participanti
+Scor 3: 1 participant
+Scor 4: 1 participant
+Scor 5: 1 participant
 ```
 
 ## Interpretarea rezultatelor
