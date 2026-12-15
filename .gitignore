@@ -1,0 +1,15 @@
+
+# Fisiere compilate
+*.exe
+*.o
+*.out
+
+# Foldere generate la compilare
+bin/
+obj/
+
+# Fisiere temporare macOS
+.DS_Store
+
+# Executabilul proiectului C
+gestiune-studenti
