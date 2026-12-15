@@ -41,3 +41,4 @@ Codul sursă și documentația proiectelor vor fi disponibile în repository-ul 
 
 - **E-mail:** [ralukaaa36@gmail.com](mailto:ralukaaa36@gmail.com)
 - **GitHub:** [github.com/ralucapetrisor](https://github.com/ralucapetrisor)
+- **LinkedIn:** [linkedin.com/in/raluca-maria-petrisor](https://www.linkedin.com/in/raluca-maria-petrisor/)
